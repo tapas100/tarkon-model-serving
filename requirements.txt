@@ -1,0 +1,11 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.4
+bentoml==1.2.18
+mlflow==2.13.2
+onnxruntime==1.18.0
+scikit-learn==1.5.0
+redis==5.0.6
+python-dotenv==1.0.1
+pytest==8.2.2
+pytest-asyncio==0.23.7
